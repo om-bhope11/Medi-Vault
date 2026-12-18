@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook Health",
+  "description": "Unified clinical records portal with patient read-only access, doctor record management, and administrator device approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
